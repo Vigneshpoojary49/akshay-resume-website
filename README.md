@@ -1,4 +1,4 @@
-# Nishanth Raghavendra — Resume & Bio-data Website
+# Akshaya — Resume & Bio-data Website
 
 A modern, responsive, multi-page personal website built with HTML5, CSS3, JavaScript and jQuery.
 
@@ -11,16 +11,16 @@ A modern, responsive, multi-page personal website built with HTML5, CSS3, JavaSc
 - `script.js` — Navigation, print and contact-form interactions
 
 ## Personal details included
-- Name: Nishanth Raghavendra
+- Name: Akshaya
 - Branch: Computer Science Engineering
-- Email: Diedara8828@gmail.com
-- Phone: +91 6364372124
-- Location: Jathabettu, Uppoor, Uppoor Post, Udupi
+- Email: 
+- Phone: +91 7349025487
+- Location: 29 Keregadde, Thondle, Yeljith Post, Byndoor TQ, Udupi District
 - Skills: C, C++, HTML, CSS, JavaScript
 
 Degree college details and the SSLC passing year were not supplied, so those fields are left for Nishanth to complete. Education details included: B.E. / B.Tech Computer Science Engineering (2024–Present), PUC at Mahatma Gandhi Memorial College (2022–2024, 72.24%), and SSLC at Milagres English Medium High School (82.24%).
 
-Bio-data includes date of birth 01-05-2006 and gender Male. Profile illustration uses the initials NR; add a profile photograph later if desired.
+Bio-data includes date of birth 08-06-2006 and gender Male. Profile illustration uses the initials NR; add a profile photograph later if desired.
 
 ## Run locally on Windows
 1. Extract this ZIP file.
